@@ -3,24 +3,20 @@ layout: default
 is_contact: true
 ---
 
-* Email: [foo@xyz.com](mailto:foo@xyz.com)
-
-* Phone: [+91-123123](tel:+91-123123)
+* Email: [hhemesat@umd.edu](mailto:hhemesat@umd.edu)
 
 ---
 
 ## Mailing Address
 
-> 221B, Baker Street
+College Park, MD
 >
-> London
->
-> United Kingdom
+> United State
 
 ---
 
 ## Social
 
-1. [Facebook](#)
-2. [Twitter](#)
-3. [Google+](#)
+1. [LinkedIn](#)
+2. [ORCID](#)
+3. [GoogleScholar](#)
