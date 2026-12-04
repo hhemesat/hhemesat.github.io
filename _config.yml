@@ -1,6 +1,6 @@
 title: Researcher
 url: "https://hhemesat.com"
-baseurl: "/researcher"
+baseurl: "/hhemesat.github.io"
 
 markdown: kramdown
 #ins_logo: "./bits-logo.png"
@@ -16,7 +16,7 @@ sass:
 
 nav:
  - name: "About"
-   link: "/researcher/"
+   link: "/hhemesat.github.io/"
  - name: "Resume"
    link: "Hemesath_CV_26.pdf"
  - name: "Contact"
