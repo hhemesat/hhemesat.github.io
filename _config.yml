@@ -12,7 +12,7 @@ sass:
 
 nav:
  - name: "About"
-   link: "index"
+   link: "/hhemesat.github.io/"
  - name: "Resume"
    link: "Hemesath_CV_26.pdf"
  - name: "Contact"
