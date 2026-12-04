@@ -11,6 +11,8 @@ sass:
     sass_dir: _sass
 
 nav:
+ - name: "About"
+   link: "index"
  - name: "Resume"
    link: "Hemesath_CV_26.pdf"
  - name: "Contact"
